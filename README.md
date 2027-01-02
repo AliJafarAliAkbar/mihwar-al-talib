@@ -12,5 +12,6 @@
 4. **عداد الامتحانات** — [فتح](tools/adad-alemtihanat/)
 5. **منسّق البحوث والمراجع** — [فتح](tools/munassiq-albuhuth/)
 6. **حاسبة المعدل التراكمي** — [فتح](tools/hasbat-almuadal/)
+7. **قائمة الواجبات** — [فتح](tools/qaimat-alwajibat/)
 
 © 2026 محور الطالب.
