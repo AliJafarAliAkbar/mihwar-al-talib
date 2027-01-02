@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b32">
+  <meta name="description" content="قائمة الواجبات من محور الطالب. نظم واجباتك ومواعيد تسليمها.">
+  <title>قائمة الواجبات | محور الطالب</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../" aria-label="العودة إلى محور الطالب">
+      <span class="brand-mark">م</span>
+      <span>محور الطالب</span>
+    </a>
+    <a class="back-link" href="../../">العودة للرئيسية</a>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <span class="eyebrow">الأداة رقم 07</span>
+      <h1>قائمة الواجبات</h1>
+      <p>سجّل واجباتك، حدد موعد التسليم، وعلّم اللي خلصته. البيانات تُحفظ على جهازك.</p>
+    </section>
+
+    <section class="add-panel">
+      <div class="section-title">
+        <div>
+          <h2>إضافة واجب</h2>
+          <p>اكتب عنوان الواجب وموعد التسليم.</p>
+        </div>
+      </div>
+
+      <form id="add-form">
+        <div class="fields">
+          <label class="field field-wide">
+            <span>عنوان الواجب</span>
+            <input id="task-title" type="text" placeholder="مثلاً: تقرير مادة الإعلام" required maxlength="80">
+          </label>
+          <label class="field">
+            <span>المادة (اختياري)</span>
+            <input id="task-subject" type="text" placeholder="مثلاً: تربية إعلامية" maxlength="40">
+          </label>
+          <label class="field">
+            <span>موعد التسليم</span>
+            <input id="task-due" type="date">
+          </label>
+        </div>
+        <div class="actions">
+          <button class="primary" type="submit">إضافة الواجب</button>
+          <button class="secondary" type="button" id="clear-done">مسح المنجز</button>
+        </div>
+        <p class="error" id="form-error" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="list-panel">
+      <div class="section-title">
+        <div>
+          <h2>واجباتك</h2>
+          <p id="list-count">لا توجد واجبات بعد.</p>
+        </div>
+        <div class="filters">
+          <button type="button" class="filter-btn active" data-filter="all">الكل</button>
+          <button type="button" class="filter-btn" data-filter="pending">قيد التنفيذ</button>
+          <button type="button" class="filter-btn" data-filter="done">منجز</button>
+        </div>
+      </div>
+
+      <div id="task-list" class="task-list"></div>
+
+      <div class="empty-state" id="empty-state">
+        <p>ما أضفت أي واجب لحد الآن.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 جميع الحقوق محفوظة — إعداد: <strong>علي جعفر علي أكبر</strong></span>
+    <a class="insta-badge" href="https://www.instagram.com/aliibeenn?cnvx=cjNmaDN3dWZyZXB2" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.93 1.35a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"/></svg>
+      <span>@aliibeenn</span>
+    </a>
+  </footer>
+</body>
+</html>
